@@ -1,0 +1,150 @@
+{
+  "brandName": "Omar Khalifa",
+  "fullName": "Omar Khalifa Mohamed",
+  "status": "Open to Opportunities",
+  "roles": [
+    "Frontend Developer",
+    "Java Engineer",
+    "Database Architect",
+    "UI/UX Enthusiast"
+  ],
+  "bio": "Software developer specializing in building **modern user interfaces** and powerful systems using Java, with deep expertise in large-scale **database management** and data architecture design.",
+  "photo": "Image/file_00000000a2f0620a975855652160793e.png",
+  "stats": [
+    {
+      "value": "3+",
+      "label": "Tech Stacks"
+    },
+    {
+      "value": "5+",
+      "label": "Projects Built"
+    },
+    {
+      "value": "2",
+      "label": "Core Languages"
+    }
+  ],
+  "about": {
+    "title": "Who I Am",
+    "subtitle": "About Me",
+    "paragraphs": [
+      "I'm **Omar Khalifa Mohamed**, a passionate **Frontend Developer** with solid expertise in **Java** and enterprise database systems.",
+      "I thrive at the intersection of elegant UI and robust backend logic, building interfaces that not only look exceptional but perform flawlessly under pressure.",
+      "My vision is always to merge programming efficiency with innovative visual design, delivering exceptional user experiences and complete, integrated technical solutions."
+    ],
+    "cardTitle": "Frontend Developer | Java & Database",
+    "cardText": "Building modern interfaces backed by powerful Java systems and optimized Oracle databases.",
+    "skills": [
+      {
+        "group": "Languages",
+        "items": [
+          "Java",
+          "JavaScript"
+        ]
+      },
+      {
+        "group": "Frontend",
+        "items": [
+          "HTML5",
+          "CSS3",
+          "React",
+          "JavaFX"
+        ]
+      },
+      {
+        "group": "Backend & Database",
+        "items": [
+          "Oracle Server",
+          "APEX"
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "title": "Featured Projects",
+    "subtitle": "What I've Built",
+    "items": [
+      {
+        "title": "Elite Motors",
+        "desc": "A high-end web platform for showcasing supercars, featuring a sleek Dark Mode and a smart admin dashboard. I developed a dynamic system that allows administrators to manage inventory in real time, adjust pricing, and track sales performance and customer satisfaction. This project highlights my ability to build responsive layouts and integrate complex business logic with a premium UI/UX.",
+        "image": "Image/EliteMotors.png",
+        "tags": [
+          "HTML",
+          "CSS",
+          "Bootstrap",
+          "JavaScript"
+        ],
+        "link": "https://omarkhalifa225.github.io/Elite_Motors/"
+      },
+      {
+        "title": "Book Story",
+        "desc": "A modern web platform designed for book enthusiasts to discover and browse a curated collection of literary works. I implemented a clean, reader-focused interface with dynamic scroll reveals and a categorized layout for seamless navigation. This project showcases my proficiency in creating content-heavy websites that maintain high performance and a minimalist aesthetic.",
+        "image": "Image/Boke-Story.png",
+        "tags": [
+          "HTML",
+          "CSS",
+          "Bootstrap",
+          "JavaScript"
+        ],
+        "link": "https://omarkhalifa225.github.io/Book-Story/"
+      },
+      {
+        "title": "Bakery",
+        "desc": "A premium, multi-page website designed for a renowned Amsterdam-based bakery to showcase its artisanal products and store locations. I focused on creating a sophisticated visual experience that reflects the brand's heritage, featuring smooth scroll animations and a fully responsive layout. This project demonstrates my expertise in translating brand identity into a modern, user-friendly web interface.",
+        "image": "Image/Bekary.png",
+        "tags": [
+          "HTML",
+          "CSS",
+          "Bootstrap",
+          "JavaScript"
+        ],
+        "link": "https://omarkhalifa225.github.io/Bakery/"
+      }
+    ]
+  },
+  "certs": {
+    "title": "My Certifications",
+    "subtitle": "Oracle Academy: 7 certificates across 3 tracks",
+    "tracks": [
+      {
+        "name": "Java",
+        "items": [
+          "Java Foundations",
+          "Java Fundamentals",
+          "Java Programming"
+        ],
+        "pending": ""
+      },
+      {
+        "name": "Database",
+        "items": [
+          "Database Foundation",
+          "Database Programming with SQL",
+          "Database Programming with PL/SQL"
+        ],
+        "pending": ""
+      },
+      {
+        "name": "Design & Architecture",
+        "items": [
+          "Database Design"
+        ],
+        "pending": "More Certifications"
+      }
+    ]
+  },
+  "contact": {
+    "title": "Let's Connect",
+    "subtitle": "Get In Touch",
+    "heading": "Have a project in mind?",
+    "text": "I'm always open to discussing new opportunities, collaborations, or ideas. Fill out the form and your message will land directly in my WhatsApp.",
+    "email": "omarkhalifa7633@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/omar-khalifa-790564360",
+    "github": "https://github.com/omarkhalifa225",
+    "whatsapp": "201098236588"
+  },
+  "footer": {
+    "name": "Omar Khalifa Mohamed",
+    "role": "Frontend Developer & Java Engineer"
+  }
+}

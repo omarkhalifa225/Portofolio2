@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Omar Khalifa | Frontend Developer &amp; Java Engineer</title>
+  <meta name="description" content="Portfolio of Omar Khalifa Mohamed: modern user interfaces, powerful Java systems and Oracle databases.">
+  <meta name="theme-color" content="#0a0f1f">
+
+  <!-- Runs before first paint, so the page never flashes ahead of the name intro. -->
+  <script>
+    (function (root) {
+      root.classList.add('js');
+      var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!calm && !location.hash) root.classList.add('intro');
+      // Safety net: if main.js never loads, show the whole page.
+      setTimeout(function () {
+        if (!window.portfolioReady) root.classList.remove('js', 'intro');
+      }, 4000);
+    })(document.documentElement);
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" integrity="sha384-XGjxtQfXaH2tnPFa9x+ruJTuLE3Aa6LhHSWRr1XeTyhezb4abCG4ccI5AkVDxqC+" crossorigin="anonymous">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Intro backdrop. The name itself is the real navbar brand, moved with a transform. -->
+  <div class="intro-backdrop" id="introBackdrop" aria-hidden="true"></div>
+
+  <header>
+    <nav class="navbar navbar-expand-lg fixed-top site-nav" id="siteNav" aria-label="Main">
+      <div class="container">
+        <a class="navbar-brand" id="brand" href="#home">Omar Khalifa</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="bi bi-list" aria-hidden="true"></i>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+            <li class="nav-item"><a class="nav-link" href="#certifications">Certs</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <p class="status hero-in" style="--i:0"><span class="status-dot" aria-hidden="true"></span>Open to Opportunities</p>
+            <h1 id="heroTitle" class="hero-in" style="--i:1">Omar Khalifa Mohamed</h1>
+
+            <p class="hero-role hero-in" style="--i:2">
+              <span class="visually-hidden">Frontend Developer, Java Engineer, Database Architect, UI/UX Enthusiast</span>
+              <span aria-hidden="true">&lt; <span id="typedRole">Frontend Developer</span><span class="caret"></span> /&gt;</span>
+            </p>
+
+            <p class="hero-bio hero-in" style="--i:3">
+              Software developer specializing in building <strong>modern user interfaces</strong> and powerful systems
+              using Java, with deep expertise in large-scale <strong>database management</strong> and data architecture design.
+            </p>
+
+            <div class="d-flex flex-wrap gap-3 mb-4 hero-in" style="--i:4">
+              <a class="btn btn-accent" href="#projects">View Projects</a>
+              <a class="btn btn-ghost" href="#contact">Contact Me</a>
+            </div>
+
+            <ul class="socials hero-in" style="--i:5" aria-label="Social links">
+              <li><a href="https://www.linkedin.com/in/omar-khalifa-790564360" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+              <li><a href="https://github.com/omarkhalifa225" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)"><i class="bi bi-github" aria-hidden="true"></i></a></li>
+              <li><a href="mailto:omarkhalifa7633@gmail.com" aria-label="Email Omar"><i class="bi bi-envelope-fill" aria-hidden="true"></i></a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-5">
+            <figure class="portrait hero-in" style="--i:6">
+              <img src="Image/file_00000000a2f0620a975855652160793e.png" width="1024" height="1536" alt="Portrait of Omar Khalifa">
+            </figure>
+          </div>
+        </div>
+
+        <dl class="stats hero-in" style="--i:7">
+          <div><dt>Tech Stacks</dt><dd>3+</dd></div>
+          <div><dt>Projects Built</dt><dd>5+</dd></div>
+          <div><dt>Core Languages</dt><dd>2</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ===== About & Skills ===== -->
+    <section class="section section-alt" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="aboutTitle">Who I Am</h2>
+          <p>About Me</p>
+        </div>
+
+        <div class="row gy-5 gx-lg-5">
+          <div class="col-lg-6 reveal">
+            <div class="prose">
+              <p>I'm <strong>Omar Khalifa Mohamed</strong>, a passionate <strong>Frontend Developer</strong> with solid expertise in <strong>Java</strong> and enterprise database systems.</p>
+              <p>I thrive at the intersection of elegant UI and robust backend logic, building interfaces that not only look exceptional but perform flawlessly under pressure.</p>
+              <p>My vision is always to merge programming efficiency with innovative visual design, delivering exceptional user experiences and complete, integrated technical solutions.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-6 reveal">
+            <div class="panel">
+              <h3>Frontend Developer | Java &amp; Database</h3>
+              <p class="muted">Building modern interfaces backed by powerful Java systems and optimized Oracle databases.</p>
+
+              <dl class="skills">
+                <div>
+                  <dt>Languages</dt>
+                  <dd><ul class="chips"><li>Java</li><li>JavaScript</li></ul></dd>
+                </div>
+                <div>
+                  <dt>Frontend</dt>
+                  <dd><ul class="chips"><li>HTML5</li><li>CSS3</li><li>React</li><li>JavaFX</li></ul></dd>
+                </div>
+                <div>
+                  <dt>Backend &amp; Database</dt>
+                  <dd><ul class="chips"><li>Oracle Server</li><li>APEX</li></ul></dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="section" id="projects" aria-labelledby="projectsTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="projectsTitle">Featured Projects</h2>
+          <p>What I've Built</p>
+        </div>
+
+        <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4 justify-content-center">
+          <div class="col reveal">
+            <article class="project">
+              <img class="project-img" src="Image/EliteMotors.png" width="1673" height="913" loading="lazy" alt="Elite Motors website screenshot">
+              <div class="project-body">
+                <h3 class="project-title">Elite Motors</h3>
+                <p class="project-desc">A high-end web platform for showcasing supercars, featuring a sleek Dark Mode and a smart admin dashboard. I developed a dynamic system that allows administrators to manage inventory in real time, adjust pricing, and track sales performance and customer satisfaction. This project highlights my ability to build responsive layouts and integrate complex business logic with a premium UI/UX.</p>
+                <ul class="chips" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li></ul>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-ghost btn-sm js-details" aria-haspopup="dialog" aria-label="Details about Elite Motors">Details</button>
+                  <a class="btn btn-accent btn-sm project-link" href="https://omarkhalifa225.github.io/Elite_Motors/" target="_blank" rel="noopener" aria-label="View Elite Motors website (opens in a new tab)">View Website</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col reveal">
+            <article class="project">
+              <img class="project-img" src="Image/Boke-Story.png" width="1676" height="915" loading="lazy" alt="Book Story website screenshot">
+              <div class="project-body">
+                <h3 class="project-title">Book Story</h3>
+                <p class="project-desc">A modern web platform designed for book enthusiasts to discover and browse a curated collection of literary works. I implemented a clean, reader-focused interface with dynamic scroll reveals and a categorized layout for seamless navigation. This project showcases my proficiency in creating content-heavy websites that maintain high performance and a minimalist aesthetic.</p>
+                <ul class="chips" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li></ul>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-ghost btn-sm js-details" aria-haspopup="dialog" aria-label="Details about Book Story">Details</button>
+                  <a class="btn btn-accent btn-sm project-link" href="https://omarkhalifa225.github.io/Book-Story/" target="_blank" rel="noopener" aria-label="View Book Story website (opens in a new tab)">View Website</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <div class="col reveal">
+            <article class="project">
+              <img class="project-img" src="Image/Bekary.png" width="1678" height="911" loading="lazy" alt="Bakery website screenshot">
+              <div class="project-body">
+                <h3 class="project-title">Bakery</h3>
+                <p class="project-desc">A premium, multi-page website designed for a renowned Amsterdam-based bakery to showcase its artisanal products and store locations. I focused on creating a sophisticated visual experience that reflects the brand's heritage, featuring smooth scroll animations and a fully responsive layout. This project demonstrates my expertise in translating brand identity into a modern, user-friendly web interface.</p>
+                <ul class="chips" aria-label="Technologies"><li>HTML</li><li>CSS</li><li>Bootstrap</li><li>JavaScript</li></ul>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-ghost btn-sm js-details" aria-haspopup="dialog" aria-label="Details about Bakery">Details</button>
+                  <a class="btn btn-accent btn-sm project-link" href="https://omarkhalifa225.github.io/Bakery/" target="_blank" rel="noopener" aria-label="View Bakery website (opens in a new tab)">View Website</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Certifications ===== -->
+    <section class="section section-alt" id="certifications" aria-labelledby="certsTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="certsTitle">My Certifications</h2>
+          <p>Oracle Academy: 7 certificates across 3 tracks</p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-md-4 reveal">
+            <div class="track">
+              <h3><i class="bi bi-cup-hot" aria-hidden="true"></i>Java</h3>
+              <ul>
+                <li>Java Foundations</li>
+                <li>Java Fundamentals</li>
+                <li>Java Programming</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="track">
+              <h3><i class="bi bi-database" aria-hidden="true"></i>Database</h3>
+              <ul>
+                <li>Database Foundation</li>
+                <li>Database Programming with SQL</li>
+                <li>Database Programming with PL/SQL</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-md-4 reveal">
+            <div class="track">
+              <h3><i class="bi bi-diagram-3" aria-hidden="true"></i>Design &amp; Architecture</h3>
+              <ul>
+                <li>Database Design</li>
+                <li class="pending">More Certifications <span>In Progress</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 id="contactTitle">Let's Connect</h2>
+          <p>Get In Touch</p>
+        </div>
+
+        <div class="row gy-5 gx-lg-5">
+          <div class="col-lg-5 reveal">
+            <h3>Have a project in mind?</h3>
+            <p class="muted">I'm always open to discussing new opportunities, collaborations, or ideas. Fill out the form and your message will land directly in my WhatsApp.</p>
+
+            <ul class="contact-list">
+              <li>
+                <i class="bi bi-envelope-fill" aria-hidden="true"></i>
+                <a href="mailto:omarkhalifa7633@gmail.com">omarkhalifa7633@gmail.com</a>
+                <button type="button" class="copy-btn" data-copy="omarkhalifa7633@gmail.com" data-label="Email address" aria-label="Copy email address"><i class="bi bi-copy" aria-hidden="true"></i></button>
+              </li>
+              <li>
+                <i class="bi bi-linkedin" aria-hidden="true"></i>
+                <a href="https://www.linkedin.com/in/omar-khalifa-790564360" target="_blank" rel="noopener">LinkedIn profile</a>
+                <button type="button" class="copy-btn" data-copy="https://www.linkedin.com/in/omar-khalifa-790564360" data-label="LinkedIn link" aria-label="Copy LinkedIn link"><i class="bi bi-copy" aria-hidden="true"></i></button>
+              </li>
+              <li>
+                <i class="bi bi-github" aria-hidden="true"></i>
+                <a href="https://github.com/omarkhalifa225" target="_blank" rel="noopener">github.com/omarkhalifa225</a>
+                <button type="button" class="copy-btn" data-copy="https://github.com/omarkhalifa225" data-label="GitHub link" aria-label="Copy GitHub link"><i class="bi bi-copy" aria-hidden="true"></i></button>
+              </li>
+            </ul>
+            <p class="copy-status" id="copyStatus" role="status" aria-live="polite"></p>
+          </div>
+
+          <div class="col-lg-7 reveal">
+            <form class="panel" id="contactForm" novalidate>
+              <div class="row g-3">
+                <div class="col-sm-6">
+                  <label class="form-label" for="cName">Your Name</label>
+                  <input class="form-control" type="text" id="cName" placeholder="Ahmed Mohamed" autocomplete="name" required>
+                  <div class="invalid-feedback">Enter your name.</div>
+                </div>
+                <div class="col-sm-6">
+                  <label class="form-label" for="cEmail">Your Email</label>
+                  <input class="form-control" type="email" id="cEmail" placeholder="ahmed@email.com" autocomplete="email" required>
+                  <div class="invalid-feedback">Enter a valid email address.</div>
+                </div>
+                <div class="col-12">
+                  <label class="form-label" for="cMsg">Message</label>
+                  <textarea class="form-control" id="cMsg" rows="5" placeholder="Tell me about your project or idea..." required></textarea>
+                  <div class="invalid-feedback">Write a short message.</div>
+                </div>
+                <div class="col-12">
+                  <button class="btn btn-accent w-100" type="submit"><i class="bi bi-whatsapp me-2" aria-hidden="true"></i>Send via WhatsApp</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-3">
+      <p class="mb-0">Designed &amp; Built by <strong>Omar Khalifa Mohamed</strong>, Frontend Developer &amp; Java Engineer</p>
+      <a href="https://github.com/omarkhalifa225" target="_blank" rel="noopener"><i class="bi bi-github me-2" aria-hidden="true"></i>GitHub</a>
+    </div>
+  </footer>
+
+  <!-- Project details dialog (filled from the clicked card) -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="modalTitle"></h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <img id="modalImg" class="project-img mb-3" alt="">
+          <p id="modalDesc" class="muted"></p>
+          <ul id="modalTags" class="chips" aria-label="Technologies"></ul>
+        </div>
+        <div class="modal-footer">
+          <a id="modalLink" class="btn btn-accent" target="_blank" rel="noopener">View Website</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
